@@ -1,0 +1,107 @@
+[
+  {
+    "id": "Q01",
+    "question": "What are the summary rules for significant digits when multiplying/dividing versus adding/subtracting?",
+    "expected_book": "fiore_dc",
+    "expected_pages": [13, 25],
+    "category": "text"
+  },
+  {
+    "id": "Q02",
+    "question": "What are the resistivity (in ohm-cm at 20 C) and temperature coefficient of copper and silver?",
+    "expected_book": "fiore_dc",
+    "expected_pages": [49, 50],
+    "category": "table"
+  },
+  {
+    "id": "Q03",
+    "question": "How is a 4-band resistor color code read, and what tolerances do silver and gold represent?",
+    "expected_book": "fiore_dc",
+    "expected_pages": [54, 55],
+    "category": "table"
+  },
+  {
+    "id": "Q04",
+    "question": "What is the Voltage Divider Rule (VDR) equation for a series resistive circuit?",
+    "expected_book": "fiore_dc",
+    "expected_pages": [82, 83],
+    "category": "equation"
+  },
+  {
+    "id": "Q05",
+    "question": "What is the product-sum rule for two parallel resistors and the N/(N+1) ratio shortcut?",
+    "expected_book": "fiore_dc",
+    "expected_pages": [113, 114],
+    "category": "equation"
+  },
+  {
+    "id": "Q06",
+    "question": "What does the Maximum Power Transfer Theorem state for load resistance and efficiency?",
+    "expected_book": "fiore_dc",
+    "expected_pages": [188, 190, 191],
+    "category": "equation"
+  },
+  {
+    "id": "Q07",
+    "question": "What are the Delta-to-Y conversion equations for Rd, Re, and Rf?",
+    "expected_book": "fiore_dc",
+    "expected_pages": [192, 194],
+    "category": "equation"
+  },
+  {
+    "id": "Q08",
+    "question": "In DC circuit analysis, how do capacitors and inductors behave initially when energized versus at steady-state?",
+    "expected_book": "fiore_dc",
+    "expected_pages": [272, 303, 306],
+    "category": "text"
+  },
+  {
+    "id": "Q09",
+    "question": "What are the transformer equations for turns ratio N, secondary voltage Vs, and reflected primary impedance Zp?",
+    "expected_book": "fiore_dc",
+    "expected_pages": [343, 344, 347],
+    "category": "equation"
+  },
+  {
+    "id": "Q10",
+    "question": "In the Shockley diode equation, what do IS, VD, n, k, and T stand for, and what is q/kT at 300 K?",
+    "expected_book": "fiore_semi",
+    "expected_pages": [32, 33],
+    "category": "equation"
+  },
+  {
+    "id": "Q11",
+    "question": "How is a Zener diode modeled in reverse bias and used in a Zener voltage regulator?",
+    "expected_book": "fiore_semi",
+    "expected_pages": [47, 78, 79],
+    "category": "text"
+  },
+  {
+    "id": "Q12",
+    "question": "How does a full-wave center-tapped rectifier differ from a four-diode bridge rectifier in terms of secondary voltage and diode drops?",
+    "expected_book": "fiore_semi",
+    "expected_pages": [72, 73, 74],
+    "category": "text"
+  },
+  {
+    "id": "Q13",
+    "question": "How is the BJT base-emitter AC dynamic resistance r'e computed from DC collector current IC?",
+    "expected_book": "fiore_semi",
+    "expected_pages": [160, 161],
+    "category": "equation"
+  },
+  {
+    "id": "Q14",
+    "question": "What is the maximum theoretical efficiency of an RC-coupled Class A amplifier compared to Class B, and at what load power percentage is Class B transistor heating worst?",
+    "expected_book": "fiore_semi",
+    "expected_pages": [205, 206, 241, 244],
+    "category": "equation"
+  },
+  {
+    "id": "Q15",
+    "question": "What is the JFET characteristic drain current equation in the constant current region, and what are the J111/J112/J113 VGS(off) and IDSS ranges?",
+    "expected_book": "fiore_semi",
+    "expected_pages": [269, 273],
+    "category": "table"
+  }
+]
