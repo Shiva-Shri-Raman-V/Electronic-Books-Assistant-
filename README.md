@@ -68,6 +68,3 @@ Run `python -m eval.run_eval` to populate `eval/eval_results.md` with your measu
 | Q14 | equation | `fiore_semi [205, 206, 241, 244]` | semi:p206, semi:p243, semi:p231, semi:p366, semi:p244 | YES (#1) | semi:p241, semi:p244, semi:p226, semi:p206, semi:p259 | YES (#1) |
 | Q15 | table | `fiore_semi [269, 273]` | semi:p270, semi:p269, semi:p274, semi:p315, semi:p279 | YES (#2) | semi:p274, semi:p269, semi:p315, semi:p291, semi:p268 | YES (#2) |
 
-## Demo Video & Links
-- Demo video: `<ADD PUBLIC SHAREABLE LINK HERE>`
-- Repository: `<ADD PUBLIC REPO LINK HERE>`
